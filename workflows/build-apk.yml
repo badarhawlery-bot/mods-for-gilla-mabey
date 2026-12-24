@@ -21,9 +21,10 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 
-           - name: Build APK
+      - name: Build APK
         run: |
-          gradle assembleDebug
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
