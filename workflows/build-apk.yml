@@ -1,4 +1,4 @@
- # CART3R MENU build update
+# CART3R MENU build update
 name: Build CART3R MENU APK
 
 on:
@@ -18,10 +18,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      -            - name: Set up Android SDK
+      - name: Set up Android SDK
         uses: android-actions/setup-android@v4
-        with:
-          packages: ''
+
       - name: Build APK
         run: |
           chmod +x gradlew
