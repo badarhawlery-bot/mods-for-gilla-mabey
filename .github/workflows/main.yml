@@ -1,4 +1,4 @@
-```yaml
+# CART3R MENU build update
 name: Build CART3R MENU APK
 
 on:
@@ -31,4 +31,3 @@ jobs:
         with:
           name: CART3R_MENU_APK
           path: app/build/outputs/apk/debug/*.apk
-```
